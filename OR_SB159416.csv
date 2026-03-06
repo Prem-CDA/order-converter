@@ -1,0 +1,4 @@
+HD|BS|OR
+OR1|A|Order_number|date|customer ref|name|address1|aaddress2|suburb|state|postcode|country
+OR2|A|Order_number|product|qty|line_number
+OR4|A|Order_number|notes
